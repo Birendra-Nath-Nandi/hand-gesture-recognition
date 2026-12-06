@@ -1,0 +1,33 @@
+{
+  "gestures": {
+    "0": {
+      "name": "Open_Palm",
+      "action": "play_pause"
+    },
+    "1": {
+      "name": "Fist",
+      "action": "mute"
+    },
+    "2": {
+      "name": "Peace",
+      "action": "next_track"
+    },
+    "3": {
+      "name": "Thumbs_Up",
+      "action": "volume_up"
+    },
+    "4": {
+      "name": "Pointing",
+      "action": "prev_track"
+    }
+  },
+  "camera": {
+    "width": 640,
+    "height": 480
+  },
+  "inference": {
+    "confidence_threshold": 0.8,
+    "smoothing_window": 5,
+    "cooldown_s": 0.8
+  }
+}

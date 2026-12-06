@@ -1,0 +1,19 @@
+# Environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded models (fetch automatically on first run)
+models/hand_landmarker.task
+
+# Recorded / generated data
+data/raw_landmarks.csv
+data/synthetic_landmarks.csv
+data/gesture_labels.json
+data/snapshots/
+tests/artifacts/
+
+# Trained artifacts
+models/gesture_classifier.pkl
+models/evaluation.txt

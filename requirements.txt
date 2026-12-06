@@ -1,0 +1,12 @@
+# Verified on Windows 11 with Python 3.14 (64-bit), CPU only.
+#
+# The blueprint suggested Python 3.10/3.11 with mediapipe 0.10.x. That line was
+# discontinued before Python 3.14, and mediapipe 1.x removed the legacy
+# mp.solutions.hands API in favour of mp.tasks.vision (see src/hand_tracker.py).
+mediapipe>=1.2.0
+opencv-python>=4.10
+scikit-learn>=1.5
+numpy>=1.26
+pandas>=2.2
+pyautogui>=0.9.54
+joblib>=1.4
